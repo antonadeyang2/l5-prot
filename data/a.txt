@@ -1,3 +1,4 @@
 base line one
 MAIN EDIT
+EVIL LINE ADDED IN RESOLUTION
 base line three
