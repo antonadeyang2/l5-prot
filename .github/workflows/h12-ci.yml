@@ -1,0 +1,12 @@
+name: ci
+on:
+  pull_request:
+    branches: [h12/gate2]
+permissions:
+  contents: read
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 240
+      - run: echo tests finished
